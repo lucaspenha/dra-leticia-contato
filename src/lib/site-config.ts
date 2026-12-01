@@ -12,7 +12,7 @@ export type Location = {
 export const siteConfig = {
   // TODO: dados de demonstração migrados do repo de referência (Replit) —
   // substituir por número/mensagem reais da cliente antes de publicar.
-  whatsappNumber: "5516999998877",
+  whatsappNumber: "5516997939679",
   defaultMessage: "Olá, gostaria de agendar uma consulta com a Dra. Letícia.",
   socials: {
     instagram: "https://instagram.com/",
