@@ -5,6 +5,6 @@ export const footerContent = {
   scheduleLabel: "Agendar conversa",
   officesLabel: "Consultórios",
   contactLabel: "Contato",
-  phoneDisplay: "(16) 99999-8877",
+  phoneDisplay: "(16) 99793-9679",
   tagline: "Harmonização facial com naturalidade",
 } as const;
